@@ -1,0 +1,70 @@
+{
+  "production_model": "Logistic Regression",
+  "results": {
+    "Logistic Regression": {
+      "roc_auc": 0.823,
+      "pr_auc": 0.648,
+      "brier": 0.145,
+      "top20_capture": 0.477
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.815,
+      "pr_auc": 0.638,
+      "brier": 0.148,
+      "top20_capture": 0.477
+    }
+  },
+  "train_rows": 5600,
+  "test_rows": 1400,
+  "base_churn_rate": 0.2771,
+  "top_features": [
+    {
+      "feature": "contract_Two year",
+      "coefficient": -1.1299
+    },
+    {
+      "feature": "contract_Month-to-month",
+      "coefficient": 0.9894
+    },
+    {
+      "feature": "tenure_months",
+      "coefficient": -0.8946
+    },
+    {
+      "feature": "internet_service_DSL",
+      "coefficient": -0.3997
+    },
+    {
+      "feature": "internet_service_Fiber optic",
+      "coefficient": 0.3775
+    },
+    {
+      "feature": "monthly_charges",
+      "coefficient": 0.3197
+    },
+    {
+      "feature": "dependents_No",
+      "coefficient": -0.3171
+    },
+    {
+      "feature": "tech_support_No internet service",
+      "coefficient": -0.3059
+    },
+    {
+      "feature": "internet_service_No",
+      "coefficient": -0.3059
+    },
+    {
+      "feature": "online_security_No internet service",
+      "coefficient": -0.3059
+    },
+    {
+      "feature": "payment_method_Electronic check",
+      "coefficient": 0.2746
+    },
+    {
+      "feature": "tech_support_Yes",
+      "coefficient": -0.2398
+    }
+  ]
+}
