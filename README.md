@@ -9,6 +9,8 @@ segmentation -> FastAPI service + Streamlit dashboard, with tests, Docker and CI
 file. To use the real data, save that CSV as `data/raw_customers.csv`, delete `data/churn.db` and
 `models/churn_model.joblib`, and rerun. Say "simulated" on your resume until you have done this.
 
+**Live demo:** https://churn-analyticss.streamlit.app/
+
 ## Run it
 ```bash
 pip install -r requirements.txt
